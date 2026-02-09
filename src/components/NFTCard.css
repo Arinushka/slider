@@ -1,0 +1,200 @@
+.nft-card {
+  background-color: #fff;
+  border-radius: 22px;
+  width: 281px;
+  height: 395px;
+  padding: 14px;
+  display: flex;
+  flex-direction: column;
+  border: 1px solid rgba(17, 24, 39, 0.06);
+  box-sizing: border-box;
+}
+
+.nft-card-media {
+  width: 253px;
+  height: 253px;
+  background: #ffffff;
+  position: relative;
+  border-radius: 20px;
+  box-sizing: border-box;
+}
+
+.nft-card-mediaInner {
+  width: 253px;
+  height: 253px;
+  background-size: cover;
+  background-position: center;
+  border-radius: 18px;
+  overflow: hidden;
+  position: relative;
+  background-color: #f3f4f6;
+}
+
+.time-left {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  background-color: rgba(28, 29, 32, 0.35);
+  color: #fff;
+  padding: 10px 14px;
+  border-radius: 10px;
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+  line-height: 1;
+  white-space: nowrap;
+  box-sizing: border-box;
+  pointer-events: none;
+}
+
+.nft-card-content {
+  padding: 20px 8px 6px 12px;
+}
+
+.nft-card-title {
+  margin: 0;
+  font-family: Poppins;
+  font-weight: 600;
+  font-size: 22px;
+  line-height: 24px;
+  color: rgba(20, 20, 22, 1);
+  margin-bottom: 20px;
+  width: 200px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap
+}
+
+.nft-title {
+  margin: 0 0 10px;
+  font-size: 16px;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  color: #111827;
+}
+
+.nft-bottom {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.nft-bid {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.nft-bid-label {
+  font-family: Poppins;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 14px;
+  line-height: 100%;
+  color: rgba(148, 163, 184, 1);
+  white-space: nowrap;
+
+}
+
+.bid-icon {
+  background-image: url('../assets/images/mdi_ethereum.svg');
+  width: 14px;
+  height: 18px;
+  background-size: cover;
+}
+
+.nft-bid-value {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: #111827;
+  font-family: Poppins;
+  font-weight: 500;
+  font-style: Medium;
+  font-size: 16.47px;
+  line-height: 150%;
+}
+
+.place-bid-btn {
+  background-color: #111827;
+  color: #fff;
+  border: none;
+  padding: 14.5px 24.5px;
+  border-radius: 12px;
+  cursor: pointer;
+  font-family: Poppins;
+  font-weight: 600;
+  font-style: SemiBold;
+  font-size: 14.12px;
+  line-height: 150%;
+  letter-spacing: 0.12px;
+}
+
+.place-bid-btn:hover {
+  background-color: rgba(51, 51, 51, 1);
+}
+
+
+@media (max-width: 1024px) {
+  .nft-card {
+    width: 210px;
+    height: 294px;
+    padding: 10px;
+  }
+
+  .nft-card-media {
+    width: 190px;
+    height: 190px;
+  }
+
+  .nft-card-mediaInner {
+    width: 190px;
+    height: 190px;
+  }
+
+  .nft-card-title {
+    width: 150px;
+    font-family: Poppins;
+    font-weight: 600;
+    font-style: SemiBold;
+    font-size: 16px;
+    line-height: 18px;
+    margin-bottom: 14px;
+  }
+
+  .time-left {
+    padding: 7px 10px;
+  }
+
+  .place-bid-btn {
+    padding: 10.5px 17.5px;
+    font-family: Poppins;
+    font-weight: 600;
+    font-style: SemiBold;
+    font-size: 11px;
+    line-height: 150%;
+    white-space: nowrap;
+  }
+
+  .nft-card-content {
+    padding: 14px 0px 0px 0px;
+  }
+
+  .nft-bid-value {
+    font-family: Poppins;
+    font-weight: 500;
+    font-style: Medium;
+    font-size: 12px;
+    line-height: 14px;
+  }
+
+  .nft-title {
+    font-family: Poppins;
+    font-weight: 600;
+    font-size: 32px;
+    line-height: 36px;
+    letter-spacing: 0px;
+  }
+
+}

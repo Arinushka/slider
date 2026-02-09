@@ -1,0 +1,156 @@
+.header {
+  display: flex;
+  justify-content: center;
+  background: #ffffff;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.06);
+  position: relative;
+  z-index: 10;
+}
+
+.header-inner {
+  width: min(1200px, calc(100% - 64px));
+  height: 78px;
+  display: flex;
+  align-items: center;
+  gap: 48px;
+  justify-content: space-between;
+}
+
+.header-logo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 53px;
+  height: 53px;
+}
+
+.header-mark {
+background-image: url('../assets/images/Wave.svg');
+width: 53px;
+height: 53px;
+}
+
+.header-nav ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  gap: 28px;
+}
+
+.header-nav a {
+  text-decoration: none;
+  color: #6b7280;
+  font-size: 12px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  font-weight: 600;
+}
+
+.header-nav a:hover {
+  color: #111827;
+}
+
+.header-burger {
+  display: none;
+  width: 44px;
+  height: 44px;
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  padding: 10px;
+  box-sizing: border-box;
+}
+
+.burger-line {
+  display: block;
+  height: 2px;
+  background: #111827;
+  border-radius: 2px;
+}
+
+.burger-line + .burger-line {
+  margin-top: 6px;
+}
+
+.mobileMenu {
+  position: fixed;
+  inset: 0;
+  background: #ffffff;
+  z-index: 50;
+  padding: 20px 18px 24px;
+  box-sizing: border-box;
+}
+
+.mobileMenu-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.mobileMenu-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.mobileMenu-name {
+  font-weight: 700;
+  font-size: 18px;
+  color: #111827;
+  letter-spacing: -0.01em;
+}
+
+.mobileMenu-close {
+  width: 44px;
+  height: 44px;
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  font-size: 28px;
+  line-height: 44px;
+  color: #111827;
+}
+
+.mobileMenu-divider {
+  height: 1px;
+  background: rgba(17, 24, 39, 0.12);
+  margin: 14px 0 22px;
+}
+
+.mobileMenu-nav {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.mobileMenu-nav a {
+  text-decoration: none;
+  color: rgba(17, 24, 39, 0.6);
+  font-weight: 700;
+  font-size: 34px;
+  letter-spacing: 0.02em;
+}
+
+.mobileMenu-nav a:hover {
+  color: rgba(17, 24, 39, 0.78);
+}
+
+@media (max-width: 375px) {
+  .header-inner {
+    width: calc(100% - 32px);
+    gap: 24px;
+  }
+
+  .header-nav {
+    display: none;
+  }
+
+  .header-burger {
+    display: inline-flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: stretch;
+  }
+}
+
